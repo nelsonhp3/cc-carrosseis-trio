@@ -1,0 +1,21 @@
+# Sistema
+.DS_Store
+*.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Outputs gerados (nao versionar PNGs renderizados)
+.claude/skills/*/assets/generated/
+.claude/skills/*/assets/_out_*/
+
+# Node (landing_ebook)
+landing_ebook/node_modules/
+landing_ebook/.next/
+landing_ebook/dist/
+
+# Dados de prospecção (sensiveis)
+*.csv
+Leads_RDStation_import.csv
+Funil_Prospeccao*.xlsx

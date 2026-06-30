@@ -1,0 +1,80 @@
+{
+  "carrosseis": [
+    {
+      "palette": "navy",
+      "plan": "Domus / Nexus",
+      "layer": "Governança · Financeiro",
+      "slides": [
+        {"role": "cover", "kicker": "Governança financeira",
+         "headline": "O papel aceita tudo. O lucro líquido da sua incorporadora, não.",
+         "hl": "lucro líquido", "motif": "dataflow"},
+        {"role": "body", "kicker": "O estudo de viabilidade",
+         "headline": "Impecável no papel. Frágil no canteiro.",
+         "body": "O VGV aprovado pela diretoria é sólido. Mas no canteiro você passa a depender de estimativas e medições manuais."},
+        {"role": "body", "kicker": "A missão da CC",
+         "headline": "Não substituímos sua gestão de caixa. Injetamos verdade nela.",
+         "body": "Garantimos a rastreabilidade e a integridade dos dados que alimentam o seu Excel.",
+         "motif": "dataflow"},
+        {"role": "mockup", "kicker": "Extração quantitativa",
+         "headline": "Cada número, calçado por um elemento auditável.",
+         "body": "Área, volume e quantitativo extraídos elemento a elemento no QTDS da CC. Extração milimétrica — o fim dos aditivos ocultos.",
+         "shot": "quantitativos_ag.png", "frame_title": "CC · QTDS · QUANTITATIVOS"},
+        {"role": "cta",
+         "headline": "Não deixe as estimativas da obra ditarem o lucro da empresa.",
+         "hl": "o lucro",
+         "button": "FALAR COM UM ESPECIALISTA"}
+      ]
+    },
+    {
+      "palette": "teal",
+      "plan": "Vital / Domus",
+      "layer": "Eficiência · Prazo",
+      "slides": [
+        {"role": "cover", "kicker": "Previsibilidade visual",
+         "headline": "Atrasar a entrega das chaves é queimar a TIR do seu empreendimento.",
+         "hl": "a TIR", "motif": "gantt"},
+        {"role": "body", "kicker": "A causa real",
+         "headline": "O problema não é a mão de obra. É a falta de previsibilidade semanal.",
+         "hl": "previsibilidade", "big": true},
+        {"role": "body", "kicker": "Simulação 4D",
+         "headline": "Veja os gargalos semanas antes de entrar no canteiro.",
+         "body": "A simulação 4D da CC antecipa gargalos logísticos. Sua construtora visualiza o que precisa fazer com antecedência.",
+         "motif": "gantt"},
+        {"role": "mockup", "kicker": "Pacotes de trabalho",
+         "headline": "O que fazer, semana a semana, antes de pisar no canteiro.",
+         "body": "EAP vinculada ao modelo 4D no painel da CC: status, desvio e execução da semana em uma só tela. Sem equipes paradas, sem quebrar e refazer.",
+         "shot": "planej_ag_gantt.png", "frame_title": "CC · 4D · PLANEJAMENTO"},
+        {"role": "cta",
+         "headline": "Antecipe a entrega, zere surpresas e destrave as parcelas do banco.",
+         "hl": "as parcelas",
+         "button": "AGENDAR DEMONSTRAÇÃO EXECUTIVA"}
+      ]
+    },
+    {
+      "palette": "amber",
+      "plan": "Nexus",
+      "layer": "Captação · ESG",
+      "slides": [
+        {"role": "cover", "kicker": "Capital & sustentabilidade",
+         "headline": "O planejamento visual que abre as portas dos fundos de investimento.",
+         "hl": "dos fundos", "bg_image": "virtual_hospital.png", "bg_treatment": "cinematic_depth"},
+        {"role": "body", "kicker": "A nova régua",
+         "headline": "Um bom terreno já não basta para captar.",
+         "body": "Bancos e FIIs buscam garantia de execução e conformidade com metas globais de ESG.",
+         "motif": "esg"},
+        {"role": "body", "kicker": "Garantia ambiental",
+         "headline": "O atestado que destrava o Crédito Verde.",
+         "body": "Relatórios automáticos de Carbono Incorporado e gestão de resíduos — a conformidade ESG que o capital subsidiado exige.",
+         "motif": "esg"},
+        {"role": "mockup", "kicker": "Garantia de execução",
+         "headline": "Uma janela transparente que reduz o risco do fundo.",
+         "body": "Apresente ao investidor o empreendimento no contexto real do entorno — uma simulação exata de como a obra se insere na cidade.",
+         "shot": "virtual_hospital.png", "frame_title": "CC · VISUALIZAÇÃO · CONTEXTO URBANO"},
+        {"role": "cta",
+         "headline": "Transforme transparência de dados em captação de excelência.",
+         "hl": "captação",
+         "button": "FALAR COM UM ESPECIALISTA"}
+      ]
+    }
+  ]
+}

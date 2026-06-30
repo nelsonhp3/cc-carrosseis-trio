@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "slides-preview",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8765", "--directory", "/Users/valente/Documents/cc-marketing"],
+      "port": 8765
+    },
+    {
+      "name": "prospeccao-dashboard",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8790", "--directory", "/Users/valente/cc-carrosseis-trio/prospeccao/outputs"],
+      "port": 8790
+    },
+    {
+      "name": "ebook-landing",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "landing_ebook"],
+      "port": 5173
+    },
+    {
+      "name": "viewer",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8123", "--directory", "/Users/valente/lancamentobase/out/web"],
+      "port": 8123
+    }
+  ]
+}
