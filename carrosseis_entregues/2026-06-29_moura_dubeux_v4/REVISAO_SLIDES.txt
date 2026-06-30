@@ -1,0 +1,105 @@
+REVISÃO DE COPY — CARROSSEL MOURA DUBEUX × CONSTRUÇÃO CONECTADA
+====================================================================
+Edite os textos abaixo e rode: python3 regenerar_com_revisao.py REVISAO_SLIDES.txt
+NÃO altere as linhas que começam com '===', 'TIPO:', 'NUM:'.
+Pode editar livremente: KICKER, HEADLINE, BODY, LEGENDA, FONTE.
+====================================================================
+
+=== SLIDE 1 ===
+NUM: 1
+TIPO: foto_overlay
+KICKER: MOURA DUBEUX × CONSTRUÇÃO CONECTADA
+HEADLINE:
+Por que a decisão do CEO
+da Moura Dubeux de ir
+para o canteiro é a maior
+aula de gestão do ano?
+BODY:
+Deslize e entenda o que isso revela sobre o futuro da gestão de obras
+FONTE: Fonte: Metro Quadrado, 2026
+
+=== SLIDE 2 ===
+NUM: 2
+TIPO: quote
+KICKER: O QUE O CEO DA MOURA DUBEUX REVELOU
+HEADLINE:
+"Fazer obras hoje dentro de um
+custo razoável, que mantenha o
+nível de rentabilidade,
+tem sido desafiador."
+BODY:
+Diego Villar, CEO da Moura Dubeux — Metro Quadrado, 2026
+
+Quando a liderança escolhe estar presente na operação,
+é porque sabe exatamente onde a margem é protegida.
+FONTE: 
+
+=== SLIDE 3 ===
+NUM: 3
+TIPO: foto_overlay
+KICKER: O GARGALO DA ESCALA
+HEADLINE:
+O "olho do dono"
+garante a margem.
+Mas o tempo de
+um CEO não escala.
+BODY:
+Como replicar esse rigor em dezenas de obras simultâneas
+sem que a diretoria precise estar em todo lugar ao mesmo tempo?
+FONTE: 
+
+=== SLIDE 4 ===
+NUM: 4
+TIPO: foto_overlay
+KICKER: A BASE TECNOLÓGICA
+HEADLINE:
+Empresas inovadoras
+como a Moura Dubeux
+já usam BIM.
+O que vem a seguir?
+BODY:
+O BIM permite projetar com precisão e antecipar problemas no modelo.
+Mas a gestão de tempo e execução no canteiro exige uma dimensão a mais.
+FONTE: 
+
+=== SLIDE 5 ===
+NUM: 5
+TIPO: mockup
+KICKER: PLANEJAMENTO 4D EM OPERAÇÃO
+HEADLINE:
+BIM + Cronograma em tempo real.
+Uma sala de controle que
+antecipa o canteiro na tela.
+BODY:
+
+LEGENDA: Tela real da plataforma Construção Conectada — Planejamento 4D
+FONTE: 
+
+=== SLIDE 6 ===
+NUM: 6
+TIPO: foto_overlay
+KICKER: NÃO É EXCLUSIVIDADE DAS GIGANTES
+HEADLINE:
+Qualquer construtora
+pode escalar a visão
+da sua diretoria.
+BODY:
+Nós atuamos lado a lado com sua equipe, implementando o 4D
+para que a sua gestão foque na estratégia —
+enquanto garantimos a previsibilidade técnica.
+FONTE: 
+
+=== SLIDE 7 ===
+NUM: 7
+TIPO: cta
+KICKER: CONSTRUÇÃO CONECTADA
+HEADLINE:
+Empresas de alto desempenho
+já sabem: a visão do dono
+não precisa ter limite
+geográfico.
+BODY:
+Se a sua construtora já domina o BIM e quer avançar
+para o próximo nível de gestão operacional,
+fale com a gente. O link está na bio.
+FONTE: construcaoconectada.com
