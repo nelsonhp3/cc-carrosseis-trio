@@ -1,0 +1,53 @@
+<html><head><meta charset='utf-8'><style>
+@font-face {font-family:'Barlow';src:url('file:///Users/valente/cc-carrosseis-trio/.claude/skills/cc-collab-carrossel/assets/fonts/BarlowCondensed-SemiBold.ttf');font-weight:700;}
+@font-face {font-family:'Barlow';src:url('file:///Users/valente/cc-carrosseis-trio/.claude/skills/cc-collab-carrossel/assets/fonts/BarlowCondensed-Regular.ttf');font-weight:400;}
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{--blue:#0080ff;--gold:#c9a227;--ink:#1a1a1a;--gray:#666;}
+body{width:1080px;height:1080px;font-family:'Barlow',sans-serif;overflow:hidden;}
+.slide{width:1080px;height:1080px;position:relative;display:flex;flex-direction:column;}
+.bg{position:absolute;inset:0;z-index:0;}
+.bg img{width:100%;height:100%;object-fit:cover;display:block;}
+.overlay{position:absolute;inset:0;z-index:1;}
+.content{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;padding:64px;}
+.badge{display:flex;align-items:center;gap:12px;margin-bottom:auto;}
+.badge img{width:32px;height:32px;}
+.badge-txt{font-size:18px;font-weight:700;letter-spacing:1px;}
+.kicker{font-size:20px;font-weight:700;letter-spacing:2px;margin-bottom:20px;}
+.headline{font-size:64px;font-weight:700;line-height:1.10;white-space:pre-line;}
+.body-txt{font-size:26px;font-weight:400;line-height:1.5;white-space:pre-line;margin-top:24px;}
+.footer{display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto;padding-top:32px;}
+.fonte{font-size:16px;}
+.pagenum{font-size:16px;font-weight:700;letter-spacing:2px;}
+.quote-mark{font-size:160px;font-weight:700;line-height:0.8;opacity:0.15;}
+.accent-bar{width:60px;height:6px;border-radius:3px;margin-bottom:24px;}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:20px 32px;border-radius:12px;font-size:22px;font-weight:700;margin-top:24px;width:fit-content;}
+</style></head><body>
+<div class='slide'>
+  <div class="bg" style="background:#ffffff;"></div>
+  <div class='content'>
+    
+        <div class="badge" style="margin-bottom:0;">
+          <img src="data:image/png;base64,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" style=""/>
+          <span class="badge-txt" style="color:#1a1a1a;">CONSTRUÇÃO CONECTADA</span>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;justify-content:center;">
+          <div class="accent-bar" style="background:var(--gold);"></div>
+          <div class="kicker" style="color:#0080ff;">A DOR DO MERCADO</div>
+          <div style="font-size:56px;font-weight:700;line-height:1.2;color:#1a1a1a;white-space:pre-line;font-style:italic;">
+            “Fazer obras hoje dentro
+de um custo razoável,
+que mantenha o nível de
+rentabilidade, tem sido
+desafiador.”
+          </div>
+          <div class="body-txt" style="color:#555555;">Diego Villar, CEO da Moura Dubeux
+Para estancar o vazamento de caixa,
+a alta gestão precisou colocar o pé na lama.</div>
+        </div>
+    
+    <div class="footer">
+      <span class="fonte" style="color:#999999;">Fonte: Metro Quadrado, 2026</span>
+      <span class="pagenum" style="color:#999999;">02 / 07</span>
+    </div>
+  </div>
+</div></body></html>
